@@ -59,3 +59,19 @@ Vanity URL name
 <p align="center">
   <b>💡 Keep Learning | Keep Building | Keep Growing 🚀</b>
 </p>
+
+---
+
+<h2 align="center">🐍 My GitHub Contributions</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Zenvix07/Zenvix07/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Zenvix07/Zenvix07/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Zenvix07/Zenvix07/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
