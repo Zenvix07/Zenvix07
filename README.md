@@ -4,19 +4,18 @@
 <h3 align="center">Aspiring Software Developer | CSE Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer+in+Progress;Learning+Data+Structures+%26+Algorithms;Exploring+Web+Development;Building+Real-World+Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer+in+Progress;Building+Real-World+Projects" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.E. Computer Science and Engineering Student
-- 💻 Learning Java and Data Structures & Algorithms
-- 🌱 Exploring Full Stack Development
-- 🔭 Building real-world software projects
-- 🎯 Goal: Become a Software Development Engineer
-- ⚡ Interested in AI and new technologies
+I'm a Computer Science and Engineering student who enjoys building software, solving problems, and exploring new technologies.
+
+I spend most of my time learning through hands-on projects, strengthening my problem-solving skills, and improving my programming knowledge. Currently, I'm focused on Java, Data Structures & Algorithms, web development, and exploring full-stack technologies.
+
+I enjoy turning ideas into practical applications, writing clean and efficient code, and continuously challenging myself to learn something new every day.
 
 ---
 
@@ -38,24 +37,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=RAJEEV2007B&theme=tokyonight" />
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. Medicine Expiry & Donation Network
-- Helps track medicine expiry dates.
-- Supports medicine donation to eligible organizations.
-- Focus: Reducing medicine waste.
-
-### 2. AI Women Safety System
-- AI-powered safety assistance concept.
-- Includes location-based safety features.
-- Focus: Smart personal safety.
-
-### 3. More Projects Coming Soon 🚀
-- Java DSA Practice
-- Web Development Projects
 
 ---
 
