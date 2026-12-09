@@ -47,9 +47,7 @@ I enjoy turning ideas into practical applications, writing clean and efficient c
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/
-rajeev-b-7b6931312
-Vanity URL name
-/">
+rajeev-b-7b6931312/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
