@@ -22,7 +22,7 @@ I enjoy turning ideas into practical applications, writing clean and efficient c
 ## 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,javascript,react,nodejs,mongodb,mysql,git,github,vscode,vercel" />
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,javascript,react,nodejs,mongodb,mysql,git,github,vscode,vercel,Docker,kubernetes" />
 </p>
 
 ---
