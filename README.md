@@ -27,19 +27,6 @@ I enjoy turning ideas into practical applications, writing clean and efficient c
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RAJEEV2007B&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJEEV2007B&layout=compact&theme=tokyonight" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RAJEEV2007B&theme=tokyonight" />
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="left">
